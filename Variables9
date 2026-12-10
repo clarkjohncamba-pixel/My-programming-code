@@ -1,0 +1,18 @@
+
+package helloworld.variables;
+
+public class Variables9 {
+
+    public static void main(String[] args) {
+
+        String myGrade = "A+";
+        char myFriendsGrade = 'B';
+
+        System.out.println("My grade is " + myGrade +
+                " and my friend's grade is " + myFriendsGrade);
+
+        System.out.println("\nThis is one line \nThis is on another");
+        System.out.println("This shows \thow \ttabs \twork!");
+
+    }
+}
